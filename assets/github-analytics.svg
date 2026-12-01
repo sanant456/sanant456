@@ -18,7 +18,7 @@
 <rect x="42" y="112" width="252" height="112" rx="15" fill="#111D30" stroke="#334155"/>
 <rect x="42" y="112" width="252" height="4" rx="2" fill="url(#blue)"/>
 <text x="60" y="143" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing=".9">ORIGINAL PUBLIC REPOS</text>
-<text x="60" y="187" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="35" font-weight="750">26</text>
+<text x="60" y="187" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="35" font-weight="750">27</text>
 <text x="60" y="208" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Non-fork · non-archived</text>
 <rect x="330" y="112" width="252" height="112" rx="15" fill="#111D30" stroke="#334155"/>
 <rect x="330" y="112" width="252" height="4" rx="2" fill="url(#violet)"/>
@@ -40,19 +40,19 @@
 <text x="44" y="340" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">JavaScript</text>
 <rect x="190" y="326" width="500" height="12" rx="6" fill="#1E293B"/>
 <rect x="190" y="326" width="500" height="12" rx="6" fill="url(#blue)"/>
-<text x="710" y="340" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">8 repos · 32%</text>
-<text x="44" y="382" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">TypeScript</text>
+<text x="710" y="340" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">8 repos · 31%</text>
+<text x="44" y="382" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Python</text>
 <rect x="190" y="368" width="500" height="12" rx="6" fill="#1E293B"/>
-<rect x="190" y="368" width="312" height="12" rx="6" fill="url(#blue)"/>
-<text x="710" y="382" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">5 repos · 20%</text>
-<text x="44" y="424" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Python</text>
+<rect x="190" y="368" width="375" height="12" rx="6" fill="url(#blue)"/>
+<text x="710" y="382" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">6 repos · 23%</text>
+<text x="44" y="424" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">TypeScript</text>
 <rect x="190" y="410" width="500" height="12" rx="6" fill="#1E293B"/>
 <rect x="190" y="410" width="312" height="12" rx="6" fill="url(#blue)"/>
-<text x="710" y="424" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">5 repos · 20%</text>
+<text x="710" y="424" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">5 repos · 19%</text>
 <text x="44" y="466" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Java</text>
 <rect x="190" y="452" width="500" height="12" rx="6" fill="#1E293B"/>
 <rect x="190" y="452" width="250" height="12" rx="6" fill="url(#blue)"/>
-<text x="710" y="466" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">4 repos · 16%</text>
+<text x="710" y="466" fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">4 repos · 15%</text>
 <text x="44" y="508" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">HTML</text>
 <rect x="190" y="494" width="500" height="12" rx="6" fill="#1E293B"/>
 <rect x="190" y="494" width="187" height="12" rx="6" fill="url(#blue)"/>
@@ -60,13 +60,13 @@
 <text x="795" y="278" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">PUBLIC ACTIVITY</text>
 <text x="795" y="300" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Observed GitHub public events · last 30 days</text>
 <path d="M800 480H1150" stroke="#475569"/>
-<rect x="801" y="461" width="7" height="19" rx="3" fill="url(#violet)" opacity="0.95"/>
-<rect x="812" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="823" y="474" width="7" height="6" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="801" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
+<rect x="812" y="474" width="7" height="6" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="823" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="834" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="845" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="856" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="867" y="455" width="7" height="25" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="856" y="455" width="7" height="25" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="867" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="878" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="889" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="900" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
@@ -75,11 +75,11 @@
 <rect x="933" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="944" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="955" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="966" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="977" y="346" width="7" height="134" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="966" y="346" width="7" height="134" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="977" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="988" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="999" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="1010" y="474" width="7" height="6" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="999" y="474" width="7" height="6" rx="3" fill="url(#violet)" opacity="0.95"/>
+<rect x="1010" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="1021" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="1032" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="1043" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
@@ -87,13 +87,13 @@
 <rect x="1065" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="1076" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="1087" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<rect x="1098" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
+<rect x="1098" y="461" width="7" height="19" rx="3" fill="url(#violet)" opacity="0.95"/>
 <rect x="1109" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
 <rect x="1120" y="478" width="7" height="2" rx="3" fill="url(#violet)" opacity="0.18"/>
-<text x="800" y="502" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">01 Nov</text>
-<text x="1150" y="502" text-anchor="end" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">30 Nov</text>
+<text x="800" y="502" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">02 Nov</text>
+<text x="1150" y="502" text-anchor="end" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">01 Dec</text>
 <text x="795" y="544" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">5 days with observed public activity</text>
 <path d="M42 568H1158" stroke="#334155"/>
 <text x="44" y="600" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Counts exclude forked and archived public repositories. Activity is based on GitHub’s bounded public event feed, not total contributions.</text>
-<text x="44" y="622" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Last generated: 30 Nov 2026 · 08:23 UTC  ·  Latest observed event: 20 Nov 2026</text>
+<text x="44" y="622" fill="#64748B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Last generated: 01 Dec 2026 · 16:05 UTC  ·  Latest observed event: 29 Nov 2026</text>
 </svg>
